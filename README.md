@@ -83,15 +83,27 @@ This is the exact flow shown by the current prototype. It opens with a preloaded
 8. Choose **Approve draft (demo only)** and point to the status confirming **Not sent**. No one is contacted.
 9. For an extra trust check, uncheck the preference to remove the draft, or choose **Reject draft**. Refreshing the page resets the local demo.
 
-### 90-second talk track
+### Six-minute hackathon showcase
 
-**Opening:** “Winter Guardian is a demo for community coordinators. This walkthrough uses fictional resident details and synthetic winter scenarios. No real resident data is used, and nothing is sent.”
+The event asks each project to give a five-to-ten-minute showcase with a demo and a brief tech-stack overview. Aim for about six minutes, leaving room for transitions and judge questions.
 
-**Problem:** “Winter weather can make existing challenges harder. Coordinators may need to decide whether a voluntary check-in could be useful, while understanding why a situation is being surfaced and respecting the resident's choices.”
+| Time | What to say and show |
+| --- | --- |
+| 0:00–0:40 | **Hook and winter theme.** “Winter weather can turn everyday barriers into harder problems. Winter Guardian explores how a community coordinator might consider a respectful check-in before a storm.” State that the demo uses fictional resident context and synthetic weather. |
+| 0:40–1:20 | **Problem and user.** “The user is a community coordinator. They need to understand why a situation may merit review and consider a voluntary next step without treating an automated score as a decision.” |
+| 1:20–3:50 | **Live demo.** Open the Providence sample area and winter storm scenario. Show Mary’s fictional fact cards, the visible concern factors, and the optional suggested next step. Explain that the assessment is deterministic and illustrative, not a forecast or validated risk score. |
+| 3:50–5:00 | **Consent and human review.** Show the unchecked sharing preference and draft-unavailable state. Select it, prepare the general draft, make a small edit, and approve the draft in demo mode. Point out that the status says “Not sent.” Optionally uncheck the preference to remove the draft. |
+| 5:00–5:40 | **How it is built.** “The interface uses Next.js App Router, React, and TypeScript. The scenario logic and draft workflow run in browser state. The app is hosted on Netlify. This prototype has no database, AI model, live weather API, or messaging integration.” |
+| 5:40–6:10 | **Utility, originality, close.** “The useful idea is a small, explainable workflow that keeps coordinators in control and makes a possible check-in easier to review. Winter Guardian doesn’t decide who needs help. It helps community coordinators consider respectful pre-storm check-ins using clear reasoning and human review. This prototype uses fictional resident context and synthetic weather scenarios, and nothing is sent automatically.” |
 
-**Walkthrough:** “Here is Mary Thompson, a fictional resident in a Providence sample neighborhood. The storm scenario and profile details are synthetic. Winter Guardian shows the factors behind a possible concern and offers a suggested next step for the coordinator to consider. The sharing preference starts off, so no draft is available until it is explicitly selected. The coordinator can prepare, edit, and review a general draft. This approval is simulated: the status remains ‘Not sent,’ and no one is contacted.”
+**If you have extra time:** show the alternate snow scenario to demonstrate that factors and suggestions change, then return to the winter storm scenario. Do not spend the live presentation reading every safeguard; point to the compact demo notice and keep the focus on the coordinator workflow.
 
-**Close:** “Winter Guardian doesn't decide who needs help. It helps community coordinators consider respectful pre-storm check-ins using clear reasoning and human review. This prototype uses fictional resident context and synthetic weather scenarios, and nothing is sent automatically.”
+**Judge criteria to make clear:**
+
+- **Theme relevance:** winter conditions are central to the demo scenarios and the timing of the proposed check-in.
+- **Originality:** transparent, deterministic reasoning is paired with explicit human review and a privacy-limited draft.
+- **Utility:** the intended user is a community coordinator reviewing possible voluntary outreach.
+- **Presentation:** show the full path from fictional context to “Not sent,” and name the tech stack.
 
 ### Slide cues
 
